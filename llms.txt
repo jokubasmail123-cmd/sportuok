@@ -1,11 +1,11 @@
 # Prakaituok
 
-> Prakaituok (https://prakaituok.lt) – nemokamas mėgėjų sporto renginių Lietuvoje kalendorius: bėgimas, trail, dviračiai (plentas, gravel, MTB), triatlonas, plaukimas, baidarės, slidinėjimas, orientavimasis. Atnaujinama kas savaitę; paskutinį kartą 2026-11-23.
+> Prakaituok (https://prakaituok.lt) – nemokamas mėgėjų sporto renginių Lietuvoje kalendorius: bėgimas, trail, dviračiai (plentas, gravel, MTB), triatlonas, plaukimas, baidarės, slidinėjimas, orientavimasis. Atnaujinama kas savaitę; paskutinį kartą 2026-11-30.
 
-Kalendoriuje 96 artėjantys renginiai (22 su patvirtinta data). „Data tikslinama“ reiškia, kad data spėjama pagal ankstesnius metus.
+Kalendoriuje 95 artėjantys renginiai (21 su patvirtinta data). „Data tikslinama“ reiškia, kad data spėjama pagal ankstesnius metus.
 
 ## Sporto šakos
-- [Bėgimo varžybos Lietuvoje](https://prakaituok.lt/begimas/): 35 renginiai
+- [Bėgimo varžybos Lietuvoje](https://prakaituok.lt/begimas/): 34 renginiai
 - [Trail bėgimo varžybos](https://prakaituok.lt/trail/): 5 renginiai
 - [Ultra bėgimai](https://prakaituok.lt/ultra/): 3 renginiai
 - [Dviračių varžybos Lietuvoje](https://prakaituok.lt/dviraciai/): 24 renginiai
@@ -39,7 +39,6 @@ Kalendoriuje 96 artėjantys renginiai (22 su patvirtinta data). „Data tikslina
 - [Renginiai Utenoje](https://prakaituok.lt/miestai/utena/)
 
 ## Mėnesiai
-- [Lapkritis 2026](https://prakaituok.lt/kalendorius/2026-11/)
 - [Gruodis 2026](https://prakaituok.lt/kalendorius/2026-12/)
 - [Sausis 2027](https://prakaituok.lt/kalendorius/2027-01/)
 - [Vasaris 2027](https://prakaituok.lt/kalendorius/2027-02/)
