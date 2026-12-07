@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Prakaituok//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ąžuolo sprintų taurė 2026
+X-WR-TIMEZONE:Europe/Vilnius
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2026-azuolo-sprintu-taure-2026@prakaituok.lt
+DTSTAMP:20261207T180442Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Ąžuolo sprintų taurė 2026
+LOCATION:Vilnius\, Vilnius\, Lietuva
+DESCRIPTION:Ąžuolo sprintų taurė 2026 vyks 2026 m. gruodžio 12 d. (š
+ eštadienį) Vilniuje (Vilnius). Distancijos: Sprintas. https://prakaituo
+ k.lt/renginiai/2026-azuolo-sprintu-taure-2026/
+URL:https://prakaituok.lt/renginiai/2026-azuolo-sprintu-taure-2026/
+END:VEVENT
+END:VCALENDAR

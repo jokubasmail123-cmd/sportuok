@@ -8,21 +8,8 @@ X-WR-TIMEZONE:Europe/Vilnius
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:2026-eurovaistines-kaledinis-begimas@prakaituok.lt
-DTSTAMP:20261130T180327Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Eurovaistinės Kalėdinis bėgimas
-LOCATION:Senamiestis\, Vilnius\, Lietuva
-DESCRIPTION:Eurovaistinės Kalėdinis bėgimas vyks 2026 m. gruodžio 5 d.
-  (šeštadienį) Vilniuje (Senamiestis). Distancijos: Nykštukų bėgimas
- \, 3 km\, 6 km\, 12 km. https://prakaituok.lt/renginiai/2026-eurovaistine
- s-kaledinis-begimas/
-URL:https://prakaituok.lt/renginiai/2026-eurovaistines-kaledinis-begimas/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-leciausias-europos-maratonas@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:Lėčiausias Europos maratonas
@@ -35,7 +22,7 @@ URL:https://prakaituok.lt/renginiai/2026-leciausias-europos-maratonas/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-varenos-kaledinis-pusmaratonis-2026@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Varėnos Kalėdinis pusmaratonis 2026
@@ -48,8 +35,34 @@ URL:https://prakaituok.lt/renginiai/2026-varenos-kaledinis-pusmaratonis-20
  26/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-azuolo-sprintu-taure-2026@prakaituok.lt
+DTSTAMP:20261207T180442Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Ąžuolo sprintų taurė 2026
+LOCATION:Vilnius\, Vilnius\, Lietuva
+DESCRIPTION:Ąžuolo sprintų taurė 2026 vyks 2026 m. gruodžio 12 d. (š
+ eštadienį) Vilniuje (Vilnius). Distancijos: Sprintas. https://prakaituo
+ k.lt/renginiai/2026-azuolo-sprintu-taure-2026/
+URL:https://prakaituok.lt/renginiai/2026-azuolo-sprintu-taure-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-misko-stadionai-ziemos-orientavimosi-serija@prakaituok.lt
+DTSTAMP:20261207T180442Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270322
+SUMMARY:Miško Stadionai (žiemos orientavimosi serija)
+LOCATION:Miškonys\, Vilniaus r.\, Lietuva
+DESCRIPTION:Miško Stadionai (žiemos orientavimosi serija) vyks 2026 m. g
+ ruodžio 13 d. – kovo 21 d. (sekmadienį) Vilniaus rajone (Miškonys). 
+ Distancijos: 5 trasos. https://prakaituok.lt/renginiai/2026-misko-stadion
+ ai-ziemos-orientavimosi-serija/
+URL:https://prakaituok.lt/renginiai/2026-misko-stadionai-ziemos-orientavim
+ osi-serija/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-druskininku-kaledinis-begimas-2026@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Druskininkų Kalėdinis bėgimas 2026
@@ -63,7 +76,7 @@ URL:https://prakaituok.lt/renginiai/2026-druskininku-kaledinis-begimas-202
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-kauno-kaledinis-begimas-2026@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Kauno „Kalėdinis bėgimas“ 2026
@@ -75,7 +88,7 @@ URL:https://prakaituok.lt/renginiai/2026-kauno-kaledinis-begimas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-zieminis-backyard-mariaus-zakarausko-taurei@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Žieminis backyard Mariaus Zakarausko taurei laimėti
@@ -89,7 +102,7 @@ URL:https://prakaituok.lt/renginiai/2026-zieminis-backyard-mariaus-zakarau
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-begimas-i-naujus-2027@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Bėgimas į Naujus 2027
@@ -102,7 +115,7 @@ URL:https://prakaituok.lt/renginiai/2026-begimas-i-naujus-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-traku-kaledinis-begimas-2026@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Trakų Kalėdinis bėgimas 2026
@@ -114,8 +127,59 @@ DESCRIPTION:Trakų Kalėdinis bėgimas 2026 vyks 2026 m. gruodžio 27 d. (
 URL:https://prakaituok.lt/renginiai/2026-traku-kaledinis-begimas-2026/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-naujametinis-begimas-kedainiuose-2027@prakaituok.lt
+DTSTAMP:20261207T180442Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Naujametinis bėgimas Kėdainiuose 2027
+LOCATION:Kėdainiai\, Kėdainiai\, Lietuva
+DESCRIPTION:Naujametinis bėgimas Kėdainiuose 2027 vyks 2027 m. sausio 3 
+ d. (sekmadienį) Kėdainiuose (Kėdainiai). Distancijos: 4 km\, 9 km. htt
+ ps://prakaituok.lt/renginiai/2027-naujametinis-begimas-kedainiuose-2027/
+URL:https://prakaituok.lt/renginiai/2027-naujametinis-begimas-kedainiuose-
+ 2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-begame-uz-laisve-mazeikiai-2027@prakaituok.lt
+DTSTAMP:20261207T180442Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Bėgame už laisvę – Mažeikiai 2027
+LOCATION:Mažeikiai\, Mažeikiai\, Lietuva
+DESCRIPTION:Bėgame už laisvę – Mažeikiai 2027 vyks 2027 m. vasario 1
+ 6 d. (antradienį) Mažeikiai (Mažeikiai). Distancijos: 3 km\, 10 km. ht
+ tps://prakaituok.lt/renginiai/2027-begame-uz-laisve-mazeikiai-2027/
+URL:https://prakaituok.lt/renginiai/2027-begame-uz-laisve-mazeikiai-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-trash-vertical-2027@prakaituok.lt
+DTSTAMP:20261207T180442Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Trash Vertical 2027
+LOCATION:Ozo kalvos\, Vilnius\, Lietuva
+DESCRIPTION:Trash Vertical 2027 vyks 2027 m. kovo 20 d. (šeštadienį) Vi
+ lniuje (Ozo kalvos). Distancijos: 90 min. https://prakaituok.lt/renginiai
+ /2027-trash-vertical-2027/
+URL:https://prakaituok.lt/renginiai/2027-trash-vertical-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-nuotykiu-lenktynes-aplink-rekyvos-ezera-202@prakaituok.lt
+DTSTAMP:20261207T180442Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Nuotykių lenktynės aplink Rėkyvos ežerą 2027
+LOCATION:Rėkyvos ežeras\, Šiauliai\, Lietuva
+DESCRIPTION:Nuotykių lenktynės aplink Rėkyvos ežerą 2027 vyks 2027 m.
+  kovo 21 d. (sekmadienį) Šiauliuose (Rėkyvos ežeras). Distancijos: ~1
+ 4\,5 km. https://prakaituok.lt/renginiai/2027-nuotykiu-lenktynes-aplink-r
+ ekyvos-ezera-202/
+URL:https://prakaituok.lt/renginiai/2027-nuotykiu-lenktynes-aplink-rekyvos
+ -ezera-202/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-kauno-akropolio-maratonas@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Kauno Akropolio maratonas
@@ -127,8 +191,20 @@ DESCRIPTION:Kauno Akropolio maratonas vyks 2027 m. balandžio 25 d. (sekma
 URL:https://prakaituok.lt/renginiai/2027-kauno-akropolio-maratonas/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-losf-krosas-2027@prakaituok.lt
+DTSTAMP:20261207T180442Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:LOSF krosas 2027
+LOCATION:Kleboniškio miškas\, Kaunas\, Lietuva
+DESCRIPTION:LOSF krosas 2027 vyks 2027 m. balandžio 28 d. (trečiadienį)
+  Kaune (Kleboniškio miškas). https://prakaituok.lt/renginiai/2027-losf-
+ krosas-2027/
+URL:https://prakaituok.lt/renginiai/2027-losf-krosas-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-swampman-backyard-ultra-7@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:SwampMan Backyard Ultra 7
@@ -140,7 +216,7 @@ URL:https://prakaituok.lt/renginiai/2027-swampman-backyard-ultra-7/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-vilnius-trail-run@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Vilnius Trail Run
@@ -153,7 +229,7 @@ URL:https://prakaituok.lt/renginiai/2027-vilnius-trail-run/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-if-vilniaus-pusmaratonis@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:„If“ Vilniaus pusmaratonis
@@ -165,7 +241,7 @@ URL:https://prakaituok.lt/renginiai/2027-if-vilniaus-pusmaratonis/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-vilnius-5-in-5@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270607
 SUMMARY:VILNIUS 5 in 5
@@ -177,7 +253,7 @@ URL:https://prakaituok.lt/renginiai/2027-vilnius-5-in-5/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-tyras-gravel-race-27@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:TYRAS Gravel Race '27
@@ -189,7 +265,7 @@ URL:https://prakaituok.lt/renginiai/2027-tyras-gravel-race-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-vilnius-5000-2027@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:Vilnius 5000 2027
@@ -201,7 +277,7 @@ URL:https://prakaituok.lt/renginiai/2027-vilnius-5000-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-temple-kauno-pusmaratonis-2027@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
 SUMMARY:TEMPLE Kauno pusmaratonis 2027
@@ -214,7 +290,7 @@ URL:https://prakaituok.lt/renginiai/2027-temple-kauno-pusmaratonis-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-labdaringas-moteru-vaziavimas@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:Labdaringas moterų važiavimas
@@ -226,7 +302,7 @@ URL:https://prakaituok.lt/renginiai/2027-labdaringas-moteru-vaziavimas/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-swedbank-vilniaus-maratonas@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:Swedbank Vilniaus maratonas
@@ -239,7 +315,7 @@ URL:https://prakaituok.lt/renginiai/2027-swedbank-vilniaus-maratonas/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-2027-m-lietuvos-orientavimosi-sporto-begte-@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270920
 SUMMARY:2027 m. Lietuvos orientavimosi sporto bėgte čempionatas (sprinta
@@ -255,7 +331,7 @@ URL:https://prakaituok.lt/renginiai/2027-2027-m-lietuvos-orientavimosi-spo
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-vertical-vilnius-2027@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:Vertical Vilnius 2027
@@ -268,7 +344,7 @@ URL:https://prakaituok.lt/renginiai/2027-vertical-vilnius-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-trail-kursiu-nerija@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271017
 SUMMARY:Trail Kuršių nerija

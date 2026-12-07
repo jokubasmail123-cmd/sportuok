@@ -8,8 +8,32 @@ X-WR-TIMEZONE:Europe/Vilnius
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:2027-trash-vertical-2027@prakaituok.lt
+DTSTAMP:20261207T180442Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Trash Vertical 2027
+LOCATION:Ozo kalvos\, Vilnius\, Lietuva
+DESCRIPTION:Trash Vertical 2027 vyks 2027 m. kovo 20 d. (šeštadienį) Vi
+ lniuje (Ozo kalvos). Distancijos: 90 min. https://prakaituok.lt/renginiai
+ /2027-trash-vertical-2027/
+URL:https://prakaituok.lt/renginiai/2027-trash-vertical-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-losf-krosas-2027@prakaituok.lt
+DTSTAMP:20261207T180442Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:LOSF krosas 2027
+LOCATION:Kleboniškio miškas\, Kaunas\, Lietuva
+DESCRIPTION:LOSF krosas 2027 vyks 2027 m. balandžio 28 d. (trečiadienį)
+  Kaune (Kleboniškio miškas). https://prakaituok.lt/renginiai/2027-losf-
+ krosas-2027/
+URL:https://prakaituok.lt/renginiai/2027-losf-krosas-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-vilnius-trail-run@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Vilnius Trail Run
@@ -22,7 +46,7 @@ URL:https://prakaituok.lt/renginiai/2027-vilnius-trail-run/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-vertical-vilnius-2027@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:Vertical Vilnius 2027
@@ -35,7 +59,7 @@ URL:https://prakaituok.lt/renginiai/2027-vertical-vilnius-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-trail-kursiu-nerija@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271017
 SUMMARY:Trail Kuršių nerija

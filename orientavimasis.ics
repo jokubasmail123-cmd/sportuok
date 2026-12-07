@@ -8,8 +8,48 @@ X-WR-TIMEZONE:Europe/Vilnius
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:2026-azuolo-sprintu-taure-2026@prakaituok.lt
+DTSTAMP:20261207T180442Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Ąžuolo sprintų taurė 2026
+LOCATION:Vilnius\, Vilnius\, Lietuva
+DESCRIPTION:Ąžuolo sprintų taurė 2026 vyks 2026 m. gruodžio 12 d. (š
+ eštadienį) Vilniuje (Vilnius). Distancijos: Sprintas. https://prakaituo
+ k.lt/renginiai/2026-azuolo-sprintu-taure-2026/
+URL:https://prakaituok.lt/renginiai/2026-azuolo-sprintu-taure-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-misko-stadionai-ziemos-orientavimosi-serija@prakaituok.lt
+DTSTAMP:20261207T180442Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270322
+SUMMARY:Miško Stadionai (žiemos orientavimosi serija)
+LOCATION:Miškonys\, Vilniaus r.\, Lietuva
+DESCRIPTION:Miško Stadionai (žiemos orientavimosi serija) vyks 2026 m. g
+ ruodžio 13 d. – kovo 21 d. (sekmadienį) Vilniaus rajone (Miškonys). 
+ Distancijos: 5 trasos. https://prakaituok.lt/renginiai/2026-misko-stadion
+ ai-ziemos-orientavimosi-serija/
+URL:https://prakaituok.lt/renginiai/2026-misko-stadionai-ziemos-orientavim
+ osi-serija/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-nuotykiu-lenktynes-aplink-rekyvos-ezera-202@prakaituok.lt
+DTSTAMP:20261207T180442Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Nuotykių lenktynės aplink Rėkyvos ežerą 2027
+LOCATION:Rėkyvos ežeras\, Šiauliai\, Lietuva
+DESCRIPTION:Nuotykių lenktynės aplink Rėkyvos ežerą 2027 vyks 2027 m.
+  kovo 21 d. (sekmadienį) Šiauliuose (Rėkyvos ežeras). Distancijos: ~1
+ 4\,5 km. https://prakaituok.lt/renginiai/2027-nuotykiu-lenktynes-aplink-r
+ ekyvos-ezera-202/
+URL:https://prakaituok.lt/renginiai/2027-nuotykiu-lenktynes-aplink-rekyvos
+ -ezera-202/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-2027-m-lietuvos-orientavimosi-sporto-begte-@prakaituok.lt
-DTSTAMP:20261130T180327Z
+DTSTAMP:20261207T180442Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270920
 SUMMARY:2027 m. Lietuvos orientavimosi sporto bėgte čempionatas (sprinta
