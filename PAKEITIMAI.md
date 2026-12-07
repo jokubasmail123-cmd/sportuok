@@ -1,5 +1,14 @@
 # Pakeitimai
 
+## 2026-12-07
+- + Naujas: Ąžuolo sprintų taurė 2026 – 2026-12-12, Vilnius (orientavimasis)
+- + Naujas: Miško Stadionai (žiemos orientavimosi serija) – kas sekmadienį 2026-12-13–2027-03-21, Miškonys (Vilniaus r.)
+- + Naujas: Naujametinis bėgimas Kėdainiuose 2027 – 2027-01-03, Kėdainiai
+- + Naujas: Bėgame už laisvę – Mažeikiai 2027 – 2027-02-16, Mažeikiai
+- + Naujas: Trash Vertical 2027 – 2027-03-20, Vilnius (Ozo kalvos)
+- + Naujas: Nuotykių lenktynės aplink Rėkyvos ežerą 2027 – 2027-03-21, Šiauliai
+- + Naujas: LOSF krosas 2027 – 2027-04-28, Kaunas (Kleboniškio miškas)
+
 ## 2026-11-23
 - + Naujas: Varėnos Kalėdinis pusmaratonis 2026 – 2026-12-12, Varėna
 - + Naujas: Žieminis backyard Mariaus Zakarausko taurei laimėti – 2026-12-19, Kauno r. (Bėgimo namai, Kūjagalviai)

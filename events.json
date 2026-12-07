@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-23",
- "count": 110,
+ "updated": "2026-12-07",
+ "count": 117,
  "events": [
   {
    "title": "Sezono uždarymas Smertkalnyje – Helovynas ir varžybos",
@@ -358,6 +358,42 @@
    "id": "e-2026-varenos-kaledinis-pusmaratonis-2026"
   },
   {
+   "title": "Ąžuolo sprintų taurė 2026",
+   "date": "2026-12-12",
+   "endDate": null,
+   "sport": "orientavimasis",
+   "city": "Vilnius",
+   "venue": "Vilnius",
+   "distances": [
+    "Sprintas"
+   ],
+   "url": "https://www.okazuolas.lt/lt/varzybos/azuolo-sprintu-taure-2026",
+   "status": "patvirtinta",
+   "note": "Sprinto orientavimosi varžybos, organizuoja OK „Ąžuolas“. Registracija dbsportas.lt.",
+   "source": "https://running.life/en/event/azuolo-sprintu-taure",
+   "region": "Vilniaus kraštas",
+   "reg": false,
+   "id": "e-2026-azuolo-sprintu-taure-2026"
+  },
+  {
+   "title": "Miško Stadionai (žiemos orientavimosi serija)",
+   "date": "2026-12-13",
+   "endDate": "2027-03-21",
+   "sport": "orientavimasis",
+   "city": "Vilniaus r.",
+   "venue": "Miškonys",
+   "distances": [
+    "5 trasos"
+   ],
+   "url": "https://gotrail.run/lt/event/misko-stadionai/2026-12-13",
+   "status": "patvirtinta",
+   "note": "Vyksta kas sekmadienį nuo 2026-12-13 iki 2027-03-21, kiekvieną kartą 5 trasos.",
+   "source": "https://gotrail.run/trail-begimo-kalendorius/lietuva",
+   "region": "Vilniaus kraštas",
+   "reg": false,
+   "id": "e-2026-misko-stadionai-ziemos-orientavimosi-serija"
+  },
+  {
    "title": "Druskininkų Kalėdinis bėgimas 2026",
    "date": "2026-12-19",
    "endDate": null,
@@ -459,6 +495,25 @@
    "id": "e-2026-traku-kaledinis-begimas-2026"
   },
   {
+   "title": "Naujametinis bėgimas Kėdainiuose 2027",
+   "date": "2027-01-03",
+   "endDate": null,
+   "sport": "begimas",
+   "city": "Kėdainiai",
+   "venue": "Kėdainiai",
+   "distances": [
+    "4 km",
+    "9 km"
+   ],
+   "url": "https://running.life/en/event/naujametinis-begimas-kedainiai",
+   "status": "patvirtinta",
+   "note": "Data iš bėgimų kalendoriaus running.life; detales tikslinti pas organizatorius.",
+   "source": "https://running.life/running-calendar/lithuania",
+   "region": "Kauno kraštas",
+   "reg": false,
+   "id": "e-2027-naujametinis-begimas-kedainiuose-2027"
+  },
+  {
    "title": "Gyvybės ir mirties keliu – pagarbos bėgimas",
    "date": "2027-01-09",
    "endDate": null,
@@ -514,6 +569,25 @@
    "region": "Utenos kraštas",
    "reg": false,
    "id": "e-2027-zalgiriada-2027"
+  },
+  {
+   "title": "Bėgame už laisvę – Mažeikiai 2027",
+   "date": "2027-02-16",
+   "endDate": null,
+   "sport": "begimas",
+   "city": "Mažeikiai",
+   "venue": "Mažeikiai",
+   "distances": [
+    "3 km",
+    "10 km"
+   ],
+   "url": "https://running.life/en/event/begame-uz-laisve-mazeikiai",
+   "status": "patvirtinta",
+   "note": "Vasario 16-osios bėgimas. Data iš bėgimų kalendoriaus running.life.",
+   "source": "https://running.life/running-calendar/lithuania",
+   "region": "Telšių kraštas",
+   "reg": false,
+   "id": "e-2027-begame-uz-laisve-mazeikiai-2027"
   },
   {
    "title": "Atviros Vilniaus rajono slidinėjimo pirmenybės",
@@ -689,6 +763,42 @@
    "id": "e-2027-rieses-krosas"
   },
   {
+   "title": "Trash Vertical 2027",
+   "date": "2027-03-20",
+   "endDate": null,
+   "sport": "trail",
+   "city": "Vilnius",
+   "venue": "Ozo kalvos",
+   "distances": [
+    "90 min"
+   ],
+   "url": "https://gotrail.run/lt/event/trash-vertical",
+   "status": "patvirtinta",
+   "note": "Komandinės 90 min plogging lenktynės – bėgi ir renki šiukšles.",
+   "source": "https://gotrail.run/trail-begimo-kalendorius/lietuva",
+   "region": "Vilniaus kraštas",
+   "reg": false,
+   "id": "e-2027-trash-vertical-2027"
+  },
+  {
+   "title": "Nuotykių lenktynės aplink Rėkyvos ežerą 2027",
+   "date": "2027-03-21",
+   "endDate": null,
+   "sport": "nuotykiu",
+   "city": "Šiauliai",
+   "venue": "Rėkyvos ežeras",
+   "distances": [
+    "~14,5 km"
+   ],
+   "url": "https://gotrail.run/lt/event/nuotykiu-lenktynes-aplink-rekyvos-ezera",
+   "status": "patvirtinta",
+   "note": "Nežymėta trasa, atskiros starto grupės žygeiviams ir bėgikams; būtina išankstinė registracija.",
+   "source": "https://gotrail.run/trail-begimo-kalendorius/lietuva",
+   "region": "Šiaulių kraštas",
+   "reg": false,
+   "id": "e-2027-nuotykiu-lenktynes-aplink-rekyvos-ezera-202"
+  },
+  {
    "title": "Klaipėda plaukia jungdama kartas",
    "date": "2027-03-27",
    "endDate": null,
@@ -797,6 +907,22 @@
    "region": "Klaipėdos kraštas",
    "reg": false,
    "id": "e-2027-palangos-pusmaratonis-pralenk-zirga"
+  },
+  {
+   "title": "LOSF krosas 2027",
+   "date": "2027-04-28",
+   "endDate": null,
+   "sport": "trail",
+   "city": "Kaunas",
+   "venue": "Kleboniškio miškas",
+   "distances": [],
+   "url": "https://gotrail.run/lt/event/losf-krosas/2027-04-28",
+   "status": "patvirtinta",
+   "note": "Registracija iki 2027-04-26.",
+   "source": "https://gotrail.run/trail-begimo-kalendorius/lietuva",
+   "region": "Kauno kraštas",
+   "reg": false,
+   "id": "e-2027-losf-krosas-2027"
   },
   {
    "title": "SwampMan Backyard Ultra 7",
