@@ -15,12 +15,12 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SPORTS = {"begimas","trail","ultra","plentas","gravel","mtb","cx","plaukimas","triatlonas","duatlonas","akvatlonas",
           "swimrun","orientavimasis","ocr","slidinejimas","nuotykiu","baidares","siaurietiskas","funkcinis"}
 REG = {
- "Vilniaus kraštas":["Vilnius","Vilniaus r.","Nemenčinė","Trakai","Trakų r.","Elektrėnai","Vievis","Šilėnai","Ukmergė","Ukmergės r.","Širvintos","Švenčionys","Švenčionių r."],
+ "Vilniaus kraštas":["Vilnius","Vilniaus r.","Nemenčinė","Trakai","Trakų r.","Elektrėnai","Vievis","Šilėnai","Ukmergė","Ukmergės r.","Širvintos","Švenčionys","Švenčionių r.","Kazlaučizna"],
  "Kauno kraštas":["Kaunas","Kauno r.","Jonava","Kaišiadorys","Kėdainiai","Prienai","Birštonas","Raseiniai"],
  "Klaipėdos kraštas":["Klaipėda","Klaipėdos r.","Palanga","Gargždai","Neringa","Šilutė","Šilutės r.","Kretinga","Šventoji"],
  "Šiaulių kraštas":["Šiauliai","Šiaulių r.","Kuršėnai","Radviliškis","Kelmė","Joniškis","Pakruojis"],
  "Panevėžio kraštas":["Panevėžys","Panevėžio r.","Pasvalys","Biržai","Rokiškis","Kupiškis"],
- "Utenos kraštas":["Utena","Molėtai","Ignalina","Anykščiai","Visaginas","Zarasai","Baltieji Lakajai"],
+ "Utenos kraštas":["Utena","Molėtai","Ignalina","Anykščiai","Visaginas","Zarasai","Baltieji Lakajai","Molėtų r."],
  "Alytaus kraštas":["Alytus","Alytaus r.","Druskininkai","Varėna","Varėnos r.","Veisiejai","Lazdijai"],
  "Marijampolės kraštas":["Marijampolė","Vištytis","Vilkaviškis","Vilkaviškio r.","Kazlų Rūdos sav.","Kalvarija","Šakiai","Gelgaudiškis"],
  "Tauragės kraštas":["Tauragė","Skaudvilė","Jurbarkas","Pagėgiai"],

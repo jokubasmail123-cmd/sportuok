@@ -1,5 +1,11 @@
 # Pakeitimai
 
+## 2026-12-14
+- + Naujas: Maratomanijos meetas – 2026-12-19, Kazlaučizna (Vilniaus apskr.)
+- + Naujas: Bėgimas „Aplink Želvos ežerą“ 2027 – 2027-01-16, Suginčiai (Molėtų r.)
+- + Naujas: Gajos žiemos sprintų taurė 2027 – 2027-01-23 ir 2027-02-13, Kaunas (orientavimasis)
+- ~ build.py: „Kazlaučizna“ priskirta Vilniaus kraštui, „Molėtų r.“ – Utenos kraštui
+
 ## 2026-12-07
 - + Naujas: Ąžuolo sprintų taurė 2026 – 2026-12-12, Vilnius (orientavimasis)
 - + Naujas: Miško Stadionai (žiemos orientavimosi serija) – kas sekmadienį 2026-12-13–2027-03-21, Miškonys (Vilniaus r.)

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07",
- "count": 117,
+ "updated": "2026-12-14",
+ "count": 120,
  "events": [
   {
    "title": "Sezono uždarymas Smertkalnyje – Helovynas ir varžybos",
@@ -434,6 +434,27 @@
    "id": "e-2026-kauno-kaledinis-begimas-2026"
   },
   {
+   "title": "Maratomanijos meetas",
+   "date": "2026-12-19",
+   "endDate": null,
+   "sport": "begimas",
+   "city": "Kazlaučizna",
+   "venue": "Kazlaučizna (Vilniaus apskr.)",
+   "distances": [
+    "9 km",
+    "17 km",
+    "34 km",
+    "43 km"
+   ],
+   "url": "https://running.life/en/event/maratomanijos-meetas",
+   "status": "patvirtinta",
+   "note": "Data ir distancijos iš bėgimų kalendoriaus running.life (sąraše nurodyta 9–43 km, tarpinės distancijos sutrumpintos).",
+   "source": "https://running.life/running-calendar/lithuania",
+   "region": "Vilniaus kraštas",
+   "reg": false,
+   "id": "e-2026-maratomanijos-meetas"
+  },
+  {
    "title": "Žieminis backyard Mariaus Zakarausko taurei laimėti",
    "date": "2026-12-19",
    "endDate": null,
@@ -549,6 +570,43 @@
    "region": "Vilniaus kraštas",
    "reg": false,
    "id": "e-2027-ziemos-akvatlonu-taure-vilniaus-etapas"
+  },
+  {
+   "title": "Bėgimas „Aplink Želvos ežerą“ 2027",
+   "date": "2027-01-16",
+   "endDate": null,
+   "sport": "trail",
+   "city": "Molėtų r.",
+   "venue": "Suginčiai",
+   "distances": [
+    "4 km",
+    "13 km"
+   ],
+   "url": "https://gotrail.run/lt/event/begimas-aplink-zelvos-ezera",
+   "status": "patvirtinta",
+   "note": "Trail bėgimas aplink Želvos ežerą. Data iš gotrail.run ir running.life kalendorių.",
+   "source": "https://gotrail.run/trail-begimo-kalendorius/lietuva",
+   "region": "Utenos kraštas",
+   "reg": false,
+   "id": "e-2027-begimas-aplink-zelvos-ezera-2027"
+  },
+  {
+   "title": "Gajos žiemos sprintų taurė 2027",
+   "date": "2027-01-23",
+   "endDate": "2027-02-13",
+   "sport": "orientavimasis",
+   "city": "Kaunas",
+   "venue": "Kaunas",
+   "distances": [
+    "sprintas"
+   ],
+   "url": "https://running.life/en/event/gajos-ziemos-sprintu-taure/2027-01-23",
+   "status": "patvirtinta",
+   "note": "Žiemos orientavimosi sprintų serija; etapai 2027-01-23 ir 2027-02-13.",
+   "source": "https://running.life/running-calendar/lithuania",
+   "region": "Kauno kraštas",
+   "reg": false,
+   "id": "e-2027-gajos-ziemos-sprintu-taure-2027"
   },
   {
    "title": "Žalgiriada 2027",
