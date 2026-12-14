@@ -1,12 +1,12 @@
 # Prakaituok
 
-> Prakaituok (https://prakaituok.lt) – nemokamas mėgėjų sporto renginių Lietuvoje kalendorius: bėgimas, trail, dviračiai (plentas, gravel, MTB), triatlonas, plaukimas, baidarės, slidinėjimas, orientavimasis. Atnaujinama kas savaitę; paskutinį kartą 2026-12-07.
+> Prakaituok (https://prakaituok.lt) – nemokamas mėgėjų sporto renginių Lietuvoje kalendorius: bėgimas, trail, dviračiai (plentas, gravel, MTB), triatlonas, plaukimas, baidarės, slidinėjimas, orientavimasis. Atnaujinama kas savaitę; paskutinį kartą 2026-12-14.
 
 Kalendoriuje 101 artėjantys renginiai (27 su patvirtinta data). „Data tikslinama“ reiškia, kad data spėjama pagal ankstesnius metus.
 
 ## Sporto šakos
 - [Bėgimo varžybos Lietuvoje](https://prakaituok.lt/begimas/): 37 renginiai
-- [Trail bėgimo varžybos](https://prakaituok.lt/trail/): 7 renginiai
+- [Trail bėgimo varžybos](https://prakaituok.lt/trail/): 8 renginiai
 - [Ultra bėgimai](https://prakaituok.lt/ultra/): 3 renginiai
 - [Dviračių varžybos Lietuvoje](https://prakaituok.lt/dviraciai/): 24 renginiai
 - [Plento dviračių renginiai](https://prakaituok.lt/plentas/): 6 renginiai

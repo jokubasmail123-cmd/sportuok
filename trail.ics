@@ -8,8 +8,21 @@ X-WR-TIMEZONE:Europe/Vilnius
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:2027-begimas-aplink-zelvos-ezera-2027@prakaituok.lt
+DTSTAMP:20261214T180429Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Bėgimas „Aplink Želvos ežerą“ 2027
+LOCATION:Suginčiai\, Molėtų r.\, Lietuva
+DESCRIPTION:Bėgimas „Aplink Želvos ežerą“ 2027 vyks 2027 m. sausio
+  16 d. (šeštadienį) Molėtų rajone (Suginčiai). Distancijos: 4 km\, 
+ 13 km. https://prakaituok.lt/renginiai/2027-begimas-aplink-zelvos-ezera-2
+ 027/
+URL:https://prakaituok.lt/renginiai/2027-begimas-aplink-zelvos-ezera-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-trash-vertical-2027@prakaituok.lt
-DTSTAMP:20261207T180442Z
+DTSTAMP:20261214T180429Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Trash Vertical 2027
@@ -21,7 +34,7 @@ URL:https://prakaituok.lt/renginiai/2027-trash-vertical-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-losf-krosas-2027@prakaituok.lt
-DTSTAMP:20261207T180442Z
+DTSTAMP:20261214T180429Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:LOSF krosas 2027
@@ -33,7 +46,7 @@ URL:https://prakaituok.lt/renginiai/2027-losf-krosas-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-vilnius-trail-run@prakaituok.lt
-DTSTAMP:20261207T180442Z
+DTSTAMP:20261214T180429Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Vilnius Trail Run
@@ -46,7 +59,7 @@ URL:https://prakaituok.lt/renginiai/2027-vilnius-trail-run/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-vertical-vilnius-2027@prakaituok.lt
-DTSTAMP:20261207T180442Z
+DTSTAMP:20261214T180429Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:Vertical Vilnius 2027
@@ -59,7 +72,7 @@ URL:https://prakaituok.lt/renginiai/2027-vertical-vilnius-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-trail-kursiu-nerija@prakaituok.lt
-DTSTAMP:20261207T180442Z
+DTSTAMP:20261214T180429Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271017
 SUMMARY:Trail Kuršių nerija

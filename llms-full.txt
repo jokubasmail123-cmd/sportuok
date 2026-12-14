@@ -1,12 +1,10 @@
-# Prakaituok: artėjantys sporto renginiai Lietuvoje (atnaujinta 2026-12-07)
+# Prakaituok: artėjantys sporto renginiai Lietuvoje (atnaujinta 2026-12-14)
 
 ## Gruodis 2026
-- 2026 m. gruodžio 12–13 d. (šeštadienis) – Lėčiausias Europos maratonas (Bėgimas, Vilnius). Distancijos: 3 km, 10 km, 21 km, 42,195 km. https://prakaituok.lt/renginiai/2026-leciausias-europos-maratonas/
-- 2026 m. gruodžio 12 d. (šeštadienis) – Varėnos Kalėdinis pusmaratonis 2026 (Bėgimas, Varėna). Distancijos: 21 km. https://prakaituok.lt/renginiai/2026-varenos-kaledinis-pusmaratonis-2026/
-- 2026 m. gruodžio 12 d. (šeštadienis) – Ąžuolo sprintų taurė 2026 (Orientavimasis, Vilnius). Distancijos: Sprintas. https://prakaituok.lt/renginiai/2026-azuolo-sprintu-taure-2026/
 - 2026 m. gruodžio 13 d. – kovo 21 d. (sekmadienis) – Miško Stadionai (žiemos orientavimosi serija) (Orientavimasis, Vilniaus r.). Distancijos: 5 trasos. https://prakaituok.lt/renginiai/2026-misko-stadionai-ziemos-orientavimosi-serija/
 - 2026 m. gruodžio 19 d. (šeštadienis) – Druskininkų Kalėdinis bėgimas 2026 (Bėgimas, Druskininkai). Distancijos: 500 m, 4 km, 8 km. https://prakaituok.lt/renginiai/2026-druskininku-kaledinis-begimas-2026/
 - 2026 m. gruodžio 19 d. (šeštadienis) – Kauno „Kalėdinis bėgimas“ 2026 (Bėgimas, Kaunas). Distancijos: 1,7 km, 5 km, 10 km. https://prakaituok.lt/renginiai/2026-kauno-kaledinis-begimas-2026/
+- 2026 m. gruodžio 19 d. (šeštadienis) – Maratomanijos meetas (Bėgimas, Kazlaučizna). Distancijos: 9 km, 17 km, 34 km, 43 km. https://prakaituok.lt/renginiai/2026-maratomanijos-meetas/
 - 2026 m. gruodžio 19 d. (šeštadienis) – Žieminis backyard Mariaus Zakarausko taurei laimėti (Ultra, Kauno r.). Distancijos: 6,7 km ratas kas valandą (backyard). https://prakaituok.lt/renginiai/2026-zieminis-backyard-mariaus-zakarausko-taurei/
 - 2026 m. gruodžio 27 d. (sekmadienis) – Bėgimas į Naujus 2027 (Bėgimas, Vilnius). Distancijos: 600 m, 5 km, 10 km, 25 km, 42,2 km. https://prakaituok.lt/renginiai/2026-begimas-i-naujus-2027/
 - 2026 m. gruodžio 27 d. (sekmadienis) – Trakų Kalėdinis bėgimas 2026 (Bėgimas, Trakai). Distancijos: 1 km, 4,5 km, 9 km, 13,5 km. https://prakaituok.lt/renginiai/2026-traku-kaledinis-begimas-2026/
@@ -15,6 +13,8 @@
 - 2027 m. sausio 3 d. (sekmadienis) – Naujametinis bėgimas Kėdainiuose 2027 (Bėgimas, Kėdainiai). Distancijos: 4 km, 9 km. https://prakaituok.lt/renginiai/2027-naujametinis-begimas-kedainiuose-2027/
 - 2027 m. sausio 9 d. (šeštadienis) – Gyvybės ir mirties keliu – pagarbos bėgimas (Bėgimas, Vilnius) – DATA TIKSLINAMA. Distancijos: ~10 km. https://prakaituok.lt/renginiai/2027-gyvybes-ir-mirties-keliu-pagarbos-begimas/
 - 2027 m. sausio 9 d. (šeštadienis) – Žiemos akvatlonų taurė – Vilniaus etapas (Akvatlonas, Vilnius) – DATA TIKSLINAMA. Distancijos: 400 m plaukimas / 3 km bėgimas, trumpesnės vaikams. https://prakaituok.lt/renginiai/2027-ziemos-akvatlonu-taure-vilniaus-etapas/
+- 2027 m. sausio 16 d. (šeštadienis) – Bėgimas „Aplink Želvos ežerą“ 2027 (Trail, Molėtų r.). Distancijos: 4 km, 13 km. https://prakaituok.lt/renginiai/2027-begimas-aplink-zelvos-ezera-2027/
+- 2027 m. sausio 23 d. – vasario 13 d. (šeštadienis) – Gajos žiemos sprintų taurė 2027 (Orientavimasis, Kaunas). Distancijos: sprintas. https://prakaituok.lt/renginiai/2027-gajos-ziemos-sprintu-taure-2027/
 
 ## Vasaris 2027
 - 2027 m. vasario 6 d. (šeštadienis) – Žalgiriada 2027 (Slidinėjimas, Ignalina) – DATA TIKSLINAMA. Distancijos: 5 km, 3 km, šeimų estafetė 2×500 m. https://prakaituok.lt/renginiai/2027-zalgiriada-2027/

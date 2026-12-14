@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Prakaituok//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maratomanijos meetas
+X-WR-TIMEZONE:Europe/Vilnius
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2026-maratomanijos-meetas@prakaituok.lt
+DTSTAMP:20261214T180429Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Maratomanijos meetas
+LOCATION:Kazlaučizna (Vilniaus apskr.)\, Kazlaučizna\, Lietuva
+DESCRIPTION:Maratomanijos meetas vyks 2026 m. gruodžio 19 d. (šeštadien
+ į) Kazlaučizna (Kazlaučizna (Vilniaus apskr.)). Distancijos: 9 km\, 17
+  km\, 34 km\, 43 km. https://prakaituok.lt/renginiai/2026-maratomanijos-m
+ eetas/
+URL:https://prakaituok.lt/renginiai/2026-maratomanijos-meetas/
+END:VEVENT
+END:VCALENDAR
